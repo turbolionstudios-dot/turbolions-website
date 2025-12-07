@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TurboLions — Jogos & Animações</title>
+  <meta name="description" content="TurboLions — estúdio indie de jogos. Conheça nossa empresa e nossos jogos, incluindo Infinity Warfare X." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff6b35;--muted:#9aa4b2;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;background:linear-gradient(180deg,#071028 0%, #051426 100%);color:#e6eef6;line-height:1.5}
+    header{padding:28px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:58px;height:58px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff9b3d);display:flex;align-items:center;justify-content:center;font-weight:700;color:#081226}
+    .title h1{margin:0;font-size:20px;letter-spacing:0.6px}
+    .title p{margin:0;color:var(--muted);font-size:13px}
+    nav{display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px;font-size:14px}
+    nav a.cta{background:var(--accent);color:#081226;font-weight:600}
+
+    main{max-width:1100px;margin:18px auto;padding:18px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center}
+    .hero-card{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 6px 20px rgba(3,6,12,0.6)}
+    .hero h2{margin:0 0 10px 0;font-size:28px}
+    .hero p{margin:0 0 16px 0;color:var(--muted)}
+    .actions{display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.04);cursor:pointer;color:#eaf2ff}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#ff9b3d);color:#081226;font-weight:700}
+
+    .company{margin-top:18px;display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .about{background:var(--card);padding:18px;border-radius:12px}
+    .stats{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px}
+    .games{margin-top:22px}
+
+    .games-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+    .game{background:var(--card);padding:14px;border-radius:12px}
+    .game h3{margin:0 0 8px 0}
+    .game p{margin:0 0 12px 0;color:var(--muted);font-size:14px}
+    .game .meta{display:flex;gap:10px;align-items:center}
+    .pill{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    footer{max-width:1100px;margin:28px auto;padding:18px;color:var(--muted);font-size:14px}
+
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.company{grid-template-columns:1fr}}  
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">TL</div>
+      <div class="title">
+        <h1>TurboLions</h1>
+        <p>Estúdio indie — Jogos & Animações</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#sobre">Empresa</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#contato" class="cta">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <h2>TurboLions — Criando jogos com paixão</h2>
+        <p>Somos um pequeno estúdio independente focado em aprender, experimentar e lançar jogos leves para dispositivos móveis. Projetos com design simples, otimização e interfaces por toque.</p>
+        <div class="actions">
+          <button class="btn primary">Conheça o projeto</button>
+          <button class="btn">Ver jogos</button>
+        </div>
+
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <div class="pill">Mobile</div>
+          <div class="pill">FPS</div>
+          <div class="pill">Godot</div>
+          <div class="pill">Prática</div>
+        </div>
+      </div>
+
+      <aside class="hero-card" style="display:flex;flex-direction:column;gap:12px">
+        <div style="font-weight:700">Dados rápidos</div>
+        <div class="stats">Fundado por desenvolvedor solo<br><small style="color:var(--muted)">Foco em aprendizado e portabilidade</small></div>
+        <div class="stats">Ferramentas: Godot, Prisma 3D<br><small style="color:var(--muted)">Fluxo: protótipo → teste → ajustar</small></div>
+      </aside>
+    </section>
+
+    <section id="sobre" class="company">
+      <div class="about">
+        <h3>Sobre a TurboLions</h3>
+        <p>TurboLions é um estúdio indie criado para desenvolver jogos e animações. O objetivo principal é aprender, testar mecânicas novas e construir projetos que rodem bem em celulares. Não temos pressa para publicar — cada projeto é uma lição.</p>
+
+        <h4 style="margin-top:12px">Missão</h4>
+        <p class="muted">Criar experiências leves e divertidas que funcionem em dispositivos modestos, priorizando jogabilidade e controle por toque.</p>
+
+        <h4 style="margin-top:12px">Visão</h4>
+        <p class="muted">Ser um laboratório de experimentos — transformar ideias em protótipos jogáveis e aprender continuamente.</p>
+      </div>
+
+      <aside class="about">
+        <h4>Equipe</h4>
+        <p>Desenvolvedor solo (você) — responsável por design, programação e assets básicos. Colaborações futuras serão registradas aqui.</p>
+
+        <h4 style="margin-top:10px">Contato</h4>
+        <p>Email: contato@turbolions.example<br>Local: Alagoinhas, BA</p>
+      </aside>
+    </section>
+
+    <section id="jogos" class="games">
+      <h3>Jogos</h3>
+      <div class="games-grid">
+
+        <article class="game">
+          <h3>Infinity Warfare X</h3>
+          <p>É o meu jogo que estou criando. É um FPS simples feito por mim para aprender e evoluir na Godot. Estou trabalhando no menu, no sistema de trocar de idioma, nos botões com imagem, nas telas de carregamento e no player com câmera 3D. A ideia é deixar o jogo leve e rodando bem no celular, usando controles de toque. Não é para publicar ainda — é só para eu praticar, testar ideias novas e melhorar no desenvolvimento de jogos.</p>
+          <div class="meta">
+            <div class="pill">Gênero: FPS</div>
+            <div class="pill">Plataforma: Mobile (Android)</div>
+            <div style="margin-left:auto"><button class="btn">Abrir projeto</button></div>
+          </div>
+        </article>
+
+        <article class="game">
+          <h3>Projeto em desenvolvimento</h3>
+          <p>Protótipos e experimentos — cenários, mecânicas e pequenas demos que servem como testes para novas ideias.</p>
+          <div class="meta">
+            <div class="pill">Gênero: Experimental</div>
+            <div class="pill">Status: Em progresso</div>
+            <div style="margin-left:auto"><button class="btn">Ver protótipos</button></div>
+          </div>
+        </article>
+
+        <article class="game">
+          <h3>Jogos futuros</h3>
+          <p>Lista de ideias e conceitos que podem virar jogos. Aqui ficam notas rápidas e prioridades.</p>
+          <div class="meta">
+            <div class="pill">Ideias: 12+</div>
+            <div class="pill">Prioridade: Baixa</div>
+            <div style="margin-left:auto"><button class="btn">Ver ideias</button></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px">
+      <div>© TurboLions — Desenvolvimento próprio. Projeto pessoal.</div>
+      <div>Made with Godot • Alagoinhas, BA</div>
+    </div>
+  </footer>
+</body>
+</html>
